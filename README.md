@@ -22,5 +22,6 @@ Here's what I've been building lately:
 If you want to learn how to build with AI and get what you build in front of people, follow along. I'm also open to roles and consulting work. If you're hiring or need a hand with a project, send me a message on LinkedIn.
 
 Website: [mattgeer.com](https://mattgeer.com/)
+
 LinkedIn: [https://www.linkedin.com/in/matt-geer/]
 YouTube: [https://www.youtube.com/@mattdgeer]
