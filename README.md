@@ -23,5 +23,6 @@ If you want to learn how to build with AI and get what you build in front of peo
 
 Website: [mattgeer.com](https://mattgeer.com/)
 
-LinkedIn: [https://www.linkedin.com/in/matt-geer/]
-YouTube: [https://www.youtube.com/@mattdgeer]
+LinkedIn: [https://www.linkedin.com/in/matt-geer/](https://www.linkedin.com/in/matt-geer/)
+
+YouTube: [https://www.youtube.com/@mattdgeer](https://www.youtube.com/@mattdgeer)
